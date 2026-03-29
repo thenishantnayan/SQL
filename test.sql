@@ -1,0 +1,2 @@
+-- INSERT INTO students VALUES(4,'NISHANT NAYAN',22);
+SELECT * FROM students;
